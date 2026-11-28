@@ -1,7 +1,7 @@
 #+title: evidence-seal | Audit Labs
 #+description: Tamper-evident seals and chain of custody for audit evidence. SHA-256 Merkle manifests, seal chaining, optional ed25519 signing and RFC 3161 timestamping.
 #+nav_label: View source →
-#+nav_url: https://gitbay.org/audit-labs/evidence-seal
+#+nav_url: https://github.com/audit-labs/evidence-seal
 #+tagline: a two-person team building for the community.
 
 #+begin_export html
@@ -16,7 +16,7 @@
                 names anything that moved. Signing and trusted timestamps prove <em>who</em> and <em>when</em>.
             </p>
             <div class="hero-actions">
-                <a href="https://gitbay.org/audit-labs/evidence-seal" class="btn-primary">View source</a>
+                <a href="https://github.com/audit-labs/evidence-seal" class="btn-primary">View source</a>
                 <a href="#install" class="btn-secondary">Install &amp; quickstart</a>
             </div>
         </div>

@@ -1,7 +1,7 @@
 #+title: audit-labs.dev
 
 * what
-source for audit-labs.dev. built with [[https://gitbay.org/krz/orgo][orgo]].
+source for audit-labs.dev. built with [[https://github.com/krz-labs/orgo][orgo]].
 
 * structure
 #+begin_example
@@ -25,10 +25,5 @@ orgo serve content -o /tmp/audit-labs-preview
 #+end_src
 
 * deploy
-gitbay serves the =pages= branch at audit-labs.dev. from an up-to-date main:
-
-#+begin_src sh
-./deploy.sh
-#+end_src
-
-it builds, commits public/ to =pages= as "Build <sha>", and pushes.
+GitHub Pages serves audit-labs.dev. Every push to =main= builds the site and
+publishes =public/= through =.github/workflows/pages.yml=.

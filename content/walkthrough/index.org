@@ -1,7 +1,7 @@
 #+title: End-to-end walkthrough | Audit Labs
 #+description: Watch one finding travel the whole Audit Labs pipeline — collect it with audit-tools, seal it with evidence-seal, map it to controls with audit-report, and measure coverage with control-coverage.
 #+nav_label: Source →
-#+nav_url: https://gitbay.org/audit-labs
+#+nav_url: https://github.com/audit-labs
 #+tagline: an independent, open-source project built for the community.
 #+footer_note: Illustrative example. &ldquo;Northwind&rdquo; and its findings are fictional. Framework mappings are the maintainers&rsquo; own interpretation — a failing row is evidence, not a compliance verdict.
 #+stylesheet: walkthrough.css
@@ -84,7 +84,7 @@ python audit_tui.py
 output/aws_audit_northwind_2026-07-29/
   <span class="o">iam_users.csv  password_policy.csv  account_security.csv</span>
   <span class="o">open_security_groups.csv  config_recorders.csv  cloudtrail.csv</span></pre>
-                <a href="https://gitbay.org/audit-labs/audit-tools" class="stage-link">audit-tools source →</a>
+                <a href="https://github.com/audit-labs/audit-tools" class="stage-link">audit-tools source →</a>
             </div>
             <div class="panel">
                 <div class="panel-bar"><span class="fname">iam_users.csv</span><span class="tag">6-file package</span></div>
