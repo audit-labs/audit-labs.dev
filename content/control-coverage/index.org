@@ -1,7 +1,7 @@
 #+title: control-coverage | Audit Labs
 #+description: Control-first coverage and blind-spot analysis. Scores an evidence corpus against the complete catalog of a framework's controls — SOC 2, ISO 27001, NIST 800-53 — for a true coverage percentage, the blind spots no finding touches, and a Statement of Applicability.
 #+nav_label: View source →
-#+nav_url: https://gitbay.org/audit-labs/control-coverage
+#+nav_url: https://github.com/audit-labs/control-coverage
 #+tagline: a two-person team building for the community.
 
 #+begin_export html
@@ -18,7 +18,7 @@
                 Statement of Applicability &mdash; from audit-report JSON you already have.
             </p>
             <div class="hero-actions">
-                <a href="https://gitbay.org/audit-labs/control-coverage" class="btn-primary">View source</a>
+                <a href="https://github.com/audit-labs/control-coverage" class="btn-primary">View source</a>
                 <a href="#install" class="btn-secondary">Install &amp; quickstart</a>
             </div>
         </div>
