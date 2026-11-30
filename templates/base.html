@@ -1,12 +1,4 @@
-{#- The layout for every page. Each page's body is an HTML export block; the keywords
-    below fill in the head, the nav button and the footer.
-
-      #+nav_label / #+nav_url   the nav button
-      #+tagline                 the footer copyright line, after "© 2026 Audit Labs — "
-      #+footer_note             optional small print under it (HTML)
-      #+footer_link_N           extra footer links, "Label | url", N from 1
-      #+stylesheet              optional page stylesheet in assets/
-      #+rel_me                  optional rel="me" identity link #}
+{#- Minimal technical index layout. Page bodies are HTML export blocks. -#}
 {%- set k = page.keywords -%}
 <!DOCTYPE html>
 <html lang="{{ site.language }}">
@@ -18,48 +10,27 @@
 {%- if k.rel_me %}
     <link rel="me" href="{{ k.rel_me }}">
 {%- endif %}
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ root }}assets/site.css">
-{%- if k.stylesheet %}
-    <link rel="stylesheet" href="{{ root }}assets/{{ k.stylesheet }}">
-{%- endif %}
 </head>
 <body>
 
-<nav>
-    <div class="nav-inner">
-        <a href="/" class="logo">AUDIT<span>LABS</span></a>
-        <ul class="nav-links">
-            <li><a href="{{ k.nav_url }}" class="btn-github">{{ k.nav_label }}</a></li>
-        </ul>
-    </div>
-</nav>
-{{ body | safe }}
+<header class="site-header">
+    <a href="/" class="site-title">audit-labs.dev</a>
+    <nav class="site-nav" aria-label="Primary">
+        <a href="https://github.com/audit-labs/audit-tools">audit-tools</a>
+        <a href="https://github.com/audit-labs">GitHub</a>
+    </nav>
+</header>
 
-<footer>
-    <div class="footer-inner">
-        <div class="footer-left">
-            <a href="/" class="footer-logo">AUDIT<span>LABS</span></a>
-            <p>© 2026 Audit Labs — {{ k.tagline }}</p>
+<main>
+{{ body | safe }}
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Audit Labs. {{ k.tagline }} · <a href="mailto:security@audit-labs.dev">Security</a></p>
 {%- if k.footer_note %}
-            <p class="footer-note">{{ k.footer_note | safe }}</p>
+    <p class="note">{{ k.footer_note | safe }}</p>
 {%- endif %}
-        </div>
-        <div class="footer-links">
-{%- if page.url != "index.html" %}
-            <a href="/">Home</a>
-{%- endif %}
-            <a href="https://github.com/audit-labs">Source</a>
-{%- for n in range(1, 10) %}
-{%- set link = k["footer_link_" ~ n] %}
-{%- if link %}
-{%- set parts = link | split(" | ") | list %}
-            <a href="{{ parts[1] }}">{{ parts[0] }}</a>
-{%- endif %}
-{%- endfor %}
-        </div>
-    </div>
 </footer>
 
 </body>

@@ -5,10 +5,10 @@ source for audit-labs.dev. built with [[https://github.com/krz-labs/orgo][orgo]]
 
 * structure
 #+begin_example
-content/          pages; each is a directory index (evidence-seal/index.org -> /evidence-seal/)
+content/          pages; index.org is the site home page
 content/orgo.toml site config
 templates/        base.html: head, nav, footer, filled from each page's keywords
-static/assets/    site.css, plus walkthrough.css for /walkthrough/
+static/assets/    site.css
 #+end_example
 
 page bodies are html export blocks. base.html lists the keywords it reads.
